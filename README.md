@@ -4,7 +4,7 @@ Query stocks, ETFs, futures, crypto, indices, FX and options from one Parquet st
 
 ## Install NUSA-Data-Store
 
-Use Python 3.9 or newer. Pip installs pandas, a compatible DuckDB version from `>=1.4.5,<3`, and inflate64, which reads the Deflate64 compression some FirstRate Data archives use. Installing from GitHub requires read access to the private repository. [NUSA-Data-Store on GitHub](https://github.com/NU-Systematic-Alpha/NUSA-Data-Store)
+Use Python 3.9 or newer. Pip installs pandas, a compatible DuckDB version from `>=1.4.5,<3`, and inflate64, which reads the Deflate64 compression some FirstRate Data archives use. [NUSA-Data-Store on GitHub](https://github.com/NU-Systematic-Alpha/NUSA-Data-Store)
 
 ### Set up your Python environment
 
@@ -18,7 +18,7 @@ source .venv/bin/activate
 
 ### Install the release wheel
 
-Sign in to GitHub and download the [NUSA-Data-Store v0.9.0 wheel](https://github.com/NU-Systematic-Alpha/NUSA-Data-Store/releases/download/v0.9.0/nusa_data_store-0.9.0-py3-none-any.whl). Run this command from the download directory.
+Download the [NUSA-Data-Store v0.9.0 wheel](https://github.com/NU-Systematic-Alpha/NUSA-Data-Store/releases/download/v0.9.0/nusa_data_store-0.9.0-py3-none-any.whl). Run this command from the download directory.
 
 ```bash
 python -m pip install --upgrade nusa_data_store-0.9.0-py3-none-any.whl
