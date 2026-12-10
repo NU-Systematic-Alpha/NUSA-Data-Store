@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "NUSA-Data-Store"
+version = "0.9.0"
+description = "Download FirstRate Data market data and query it from a Parquet store grouped by instrument: stocks, ETFs, futures, crypto, indices, FX and options"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["boto3>=1.36.0", "duckdb>=1.4.5,<3", "inflate64>=1.0", "pandas", "python-dotenv>=1.0"]
+
+[project.scripts]
+NUSA-Data-Store = "NUSA_Data_Store:main"
+NUSA-Data-Store-upload = "NUSA_Data_Store:upload_main"
+NUSA-Data-Store-download = "NUSA_Data_Store_firstrate:download_main"
+NUSA-Data-Store-verify = "NUSA_Data_Store_firstrate:verify_main"
+
+[tool.setuptools]
+py-modules = ["NUSA_Data_Store", "NUSA_Data_Store_build", "NUSA_Data_Store_firstrate", "NUSA_Data_Store_vultr_bandwidth"]
